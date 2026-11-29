@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Book a visit with Serinio Hospital." />
+    <title>Appointments | Serinio Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Serinio Hospital home"><span class="brand-mark">+</span><span>Serinio <small>Hospital</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="patients.html">Patients</a>
+        <a class="active" href="appointment.html" aria-current="page">Appointments</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="header-cta" href="appointment.html">Book a visit <span>↗</span></a>
+    </header>
+    <main class="appointment-section page-content">
+      <div class="appointment-intro">
+        <p class="eyebrow">Your next step</p>
+        <h1 class="page-title">Let's get you<br /><span>feeling well.</span></h1>
+        <p>Tell us a little about yourself and we'll prepare your visit. No account needed.</p>
+        <div class="hours"><span>MON–FRI</span><strong>8:00 AM — 8:00 PM</strong><span>SAT–SUN</span><strong>9:00 AM — 5:00 PM</strong></div>
+      </div>
+      <form class="appointment-form" id="appointmentForm">
+        <div class="form-heading"><span class="form-step" id="formStep">01</span><div><h2 id="formTitle">Add a patient</h2><p id="formSubtitle">Create a patient record and schedule their visit.</p></div></div>
+        <input id="recordId" name="recordId" type="hidden" />
+        <label for="fullName">Full name <input id="fullName" name="fullName" type="text" placeholder="e.g. Alex Morgan" required /></label>
+        <div class="form-row">
+          <label for="visitType">What do you need? <select id="visitType" name="visitType" required><option>Primary care</option><option>Women's health</option><option>Mental wellness</option><option>Urgent care</option></select></label>
+          <label for="visitDate">Preferred date <input id="visitDate" name="visitDate" type="date" required /></label>
+        </div>
+        <label for="phone">Phone number <input id="phone" name="phone" type="tel" placeholder="(555) 000-0000" required /></label>
+        <div class="form-actions"><button class="button button-dark" id="submitButton" type="submit">Add patient <span>→</span></button><button class="button button-cancel" id="cancelButton" type="button" hidden>Cancel edit</button></div>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </main>
+    <footer>
+      <a class="brand" href="index.html"><span class="brand-mark">+</span><span>Serinio <small>Hospital</small></span></a>
+      <p>Care that listens. Care that stays.</p>
+      <span>© <span class="current-year">2026</span> Serinio Hospital</span>
+    </footer>
+    <script src="js/shared.js"></script>
+    <script src="js/appointment.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="View and manage the Serinio Hospital patient queue." />
+    <title>Patients | Serinio Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Serinio Hospital home"><span class="brand-mark">+</span><span>Serinio <small>Hospital</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a class="active" href="patients.html" aria-current="page">Patients</a>
+        <a href="appointment.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="header-cta" href="appointment.html">Book a visit <span>↗</span></a>
+    </header>
+    <main class="patient-section page-content">
+      <div class="section-heading">
+        <div><p class="eyebrow">Patient dashboard</p><h1 class="page-title">Your care,<br /><span>at a glance.</span></h1></div>
+        <p class="section-intro">Your visit details are kept together here so you always know what comes next.</p>
+      </div>
+      <div class="dashboard">
+        <div class="dashboard-header"><span><i class="status-light"></i> PATIENT QUEUE</span><span><b id="recordCount">0</b> WAITING · <span id="todayDate">TODAY</span></span></div>
+        <div class="dashboard-footer"><span id="dashboardMessage">New patients will appear in the waiting queue.</span><a href="appointment.html">Admit patient →</a></div>
+        <div class="records-wrap">
+          <h2 class="table-title">Waiting for treatment</h2>
+          <p class="table-help">Choose what happens next when a patient reaches the front of the queue.</p>
+          <table class="records-table"><thead><tr><th>Patient</th><th>Service</th><th>Appointment</th><th>Phone</th><th>Queue decision</th></tr></thead><tbody id="recordsBody"></tbody></table>
+          <p class="empty-records" id="emptyRecords">No patients are waiting. Admit a patient above to start the queue.</p>
+        </div>
+        <div class="records-wrap history-wrap">
+          <h2 class="table-title">Patients already treated</h2>
+          <table class="records-table"><thead><tr><th>Patient</th><th>Service</th><th>Appointment</th><th>Phone</th><th>Status</th></tr></thead><tbody id="treatedRecordsBody"></tbody></table>
+          <p class="empty-records" id="emptyTreatedRecords">No treated patients yet.</p>
+        </div>
+        <div class="records-wrap history-wrap">
+          <h2 class="table-title">Not treated</h2>
+          <table class="records-table"><thead><tr><th>Patient</th><th>Service</th><th>Appointment</th><th>Phone</th><th>Status</th></tr></thead><tbody id="declinedRecordsBody"></tbody></table>
+          <p class="empty-records" id="emptyDeclinedRecords">No patients marked as not treated.</p>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <a class="brand" href="index.html"><span class="brand-mark">+</span><span>Serinio <small>Hospital</small></span></a>
+      <p>Care that listens. Care that stays.</p>
+      <span>© <span class="current-year">2026</span> Serinio Hospital</span>
+    </footer>
+    <script src="js/shared.js"></script>
+    <script src="js/patients.js"></script>
+  </body>
+</html>
